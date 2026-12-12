@@ -6,8 +6,8 @@
   --line: #1e2b35;
   --line-soft: #16212a;
   --text: #e9eef2;
-  --muted: #94a4ad;
-  --dim: #6f7f89;
+  --muted: #a6b4bb;
+  --dim: #8b9aa2;
   --accent: #55e6b0;
   --accent-soft: rgba(85, 230, 176, 0.12);
   --amber: #ffb45c;
@@ -255,12 +255,13 @@ a {
   max-width: 15ch;
   margin: 0;
   font-size: clamp(2.65rem, 5.4vw, 4.5rem);
-  line-height: 0.98;
+  line-height: 1.03;
   letter-spacing: -0.035em;
 }
 
 .highlight {
-  background: linear-gradient(transparent 64%, rgba(85, 230, 176, 0.24) 64%);
+  padding: 0 0.06em;
+  background: linear-gradient(transparent 68%, rgba(85, 230, 176, 0.24) 68%);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }

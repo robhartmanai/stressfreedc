@@ -68,7 +68,9 @@
   if (seatStatus) {
     seatStatus.textContent = SEATS_TAKEN >= 8
       ? "batch full"
-      : `${Math.max(0, 8 - SEATS_TAKEN)} seats open`;
+      : SEATS_TAKEN === 0
+        ? "First batch"
+        : `${Math.max(0, 8 - SEATS_TAKEN)} seats open`;
   }
 
   if (SEATS_TAKEN >= 8) {
