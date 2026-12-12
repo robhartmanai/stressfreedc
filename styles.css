@@ -261,7 +261,8 @@ a {
 
 .highlight {
   padding: 0 0.06em;
-  background: linear-gradient(transparent 68%, rgba(85, 230, 176, 0.24) 68%);
+  color: #fff;
+  background: linear-gradient(transparent 70%, rgba(85, 230, 176, 0.26) 70%);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
