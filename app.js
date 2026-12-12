@@ -9,9 +9,6 @@
   const FORM_ENDPOINT =
     "https://functions.openapps.xyz/apps/cf614aedcf4cdabfa9c45095/api/forms/Asss99Uyvrq8FzumaVqY/responses";
 
-  // Standalone version of the same application, used as a no-JS fallback.
-  const FORM_FALLBACK = "https://forms-free.openapps.xyz/f/Asss99Uyvrq8FzumaVqY";
-
   // Paste your Stripe / PayPal payment link here. Leave empty to use the
   // "request your payment link" email fallback while the checkout is connected.
   const PAYMENT_LINK = "";
