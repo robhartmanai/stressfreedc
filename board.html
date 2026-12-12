@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSORT Board &amp; Stewardship — draft charter</title>
+  <meta name="description" content="A draft board and domain-stewardship charter for CSORT: entity options, governance, domain policy, and an illustrative cash-flow model. Not legal advice.">
+  <meta name="theme-color" content="#06090c">
+  <meta property="og:title" content="CSORT Board &amp; Stewardship">
+  <meta property="og:description" content="A board that owns the mission, the domains, and the money.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2306090c'/%3E%3Cpath d='M20 5 32 10v9c0 8-5.5 14-12 17C13.5 33 8 27 8 19V10L20 5Z' fill='none' stroke='%2355e6b0' stroke-width='2'/%3E%3Cpath d='m20 12 3 6h6l-5 4 2 6-6-4-6 4 2-6-5-4h6l3-6Z' fill='%2355e6b0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .notice {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--amber);
+      background: var(--amber-soft);
+      border-radius: 12px;
+      color: #ffe4c7;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 24px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--panel);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line-soft);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: 0; }
+    td:last-child, th:last-child { text-align: right; }
+    .num-cell { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    @media (max-width: 860px) {
+      .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 16px;
+        padding: 12px 0;
+      }
+      .header-inner {
+        flex-wrap: wrap;
+        padding: 12px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="CSORT home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 2.5 34 8v10c0 9-6 15.5-14 19C12 33.5 6 27 6 18V8l14-5.5Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="m20 11 3.2 6.4L29.5 19l-6.3 1.6L20 27l-3.2-6.4L10.5 19l6.3-1.6L20 11Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <strong>CSORT</strong>
+          <small>Cyber &amp; Security Operator Resilience Training</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Interns</a>
+        <a href="platform.html">Platform</a>
+        <a href="board.html">Board</a>
+        <a href="index.html#apply">Apply</a>
+      </nav>
+
+      <a class="btn btn-small" href="mailto:hello@stressfreedc.org?subject=CSORT%20board%20interest">Board interest</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Governance · draft charter</p>
+          <h1>A board that owns the mission, the domains, and the money.</h1>
+          <p class="lede">CSORT needs a governance container for free DC courses, paid intern calls, fundraising, and a 1,055-row domain portfolio. This page is a working draft for review by counsel and a prospective board — not legal advice, and not a claim that an entity or board exists yet.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#policy">See the stewardship policy</a>
+            <a class="btn btn-ghost" href="platform.html">Back to the platform</a>
+          </div>
+
+          <p class="hero-meta">Entity options · board roles · meetings · domain policy · cash-flow guardrails</p>
+        </div>
+
+        <aside class="seat-card" aria-label="Proposed board structure">
+          <div class="seat-top">
+            <span class="tag">Proposed</span>
+            <span class="seat-status">For review</span>
+          </div>
+          <div class="seat-big" aria-hidden="true">05</div>
+          <p class="seat-label">proposed board seats</p>
+          <ul class="seat-list">
+            <li><span>Directors</span><strong>5–7</strong></li>
+            <li><span>Officers</span><strong>3</strong></li>
+            <li><span>Committees</span><strong>4</strong></li>
+            <li><span>Meetings</span><strong>Mo + Q</strong></li>
+          </ul>
+          <div class="seat-foot">Draft · counsel and board review required</div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Why a board">
+      <div class="container">
+        <p>Promises need owners <span>·</span> Domains need stewardship <span>·</span> Cash needs guardrails</p>
+      </div>
+    </div>
+
+    <section class="section" id="why">
+      <div class="container">
+        <p class="eyebrow">Why now</p>
+        <h2>A launch is not the same as a governance system.</h2>
+        <p class="section-lede">CSORT is asking people to pay for a call, join a cohort, volunteer, and donate. It is also holding a large domain portfolio. A board provides continuity, decision records, and checks that outlive any one founder's schedule.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Promises need owners</h3>
+            <p>Free courses, the $139 founding call, intern placements, volunteer agreements, and fundraising promises all need clear ownership, supervision, and a way to close loops.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Domains need stewardship</h3>
+            <p>A receipt is not proof of ownership. Renewal, DNS, redirects, privacy, and adult-content separation need a registry, a policy, and a named steward.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Cash needs guardrails</h3>
+            <p>Payments, refunds, processing fees, sponsorship recognition, and reserves need a budget, reconciliation, and board approval rules.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="entity">
+      <div class="container">
+        <p class="eyebrow">Entity options</p>
+        <h2>Choose the structure with counsel.</h2>
+        <p class="section-lede">The right structure depends on tax status, fundraising, liability, and how CSORT plans to grow. These are common options, not a recommendation.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>501(c)() nonprofit</h3>
+            <p>Fits free community education and mission-driven fundraising. Tax-exempt status is not automatic; filing and approval take time. Donations may be deductible only if the organization qualifies.</p>
+          </article>
+          <article class="card">
+            <h3>Nonprofit LLC</h3>
+            <p>Flexible, but tax treatment, state rules, and charitable-purpose fit vary. Check whether the liability shield and mission structure work for CSORT.</p>
+          </article>
+          <article class="card">
+            <h3>For-profit LLC / corporation</h3>
+            <p>Fits selling services or sponsorships and retaining earnings. Mission drift and donor-deductibility issues need careful design.</p>
+          </article>
+          <article class="card">
+            <h3>Existing entity</h3>
+            <p>If CSORT already sits under another entity, adopt a board resolution or amend the structure rather than creating a duplicate. Confirm ownership of domains, bank accounts, and IP.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="structure">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Structure &amp; cadence</p>
+          <h2>A small board with clear committees.</h2>
+          <p class="section-lede">A 5–7 person board with staggered terms can cover program, domains, finance, and volunteers without becoming a club. Officers and committees do the work; the board sets direction and checks it.</p>
+
+          <ul class="checklist">
+            <li><strong>Board:</strong> 5–7 directors, at least two not founders/employees.</li>
+            <li><strong>Officers:</strong> Chair, Secretary, Treasurer.</li>
+            <li><strong>Committees:</strong> Program &amp; Interns; Domain Stewardship; Finance &amp; Cash Flow; Volunteer &amp; Community.</li>
+            <li><strong>Terms:</strong> 2–3 years, staggered, renewable per bylaws.</li>
+            <li><strong>Quorum/conflicts:</strong> defined in bylaws; annual conflict disclosure and recusal.</li>
+            <li><strong>Records:</strong> minutes, resolutions, votes, conflict disclosures, and a decision log.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Meeting rhythm</h3>
+          <ul class="plain-list">
+            <li><strong>Monthly operations (60 min):</strong> intern/volunteer status, program delivery, cash position, domain/DNS issues, risks.</li>
+            <li><strong>Quarterly board (90 min):</strong> budget vs actual, keep/retire review, partnerships, compliance, governance.</li>
+            <li><strong>Annual:</strong> strategy, audit/review, tax filings, board self-assessment, next-year renewal budget.</li>
+          </ul>
+          <p class="muted">The board should approve the agenda, the minutes, and any material decision. If the founder is also the board chair, separate roles or add an independent director for key decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="policy">
+      <div class="container">
+        <p class="eyebrow">Domain stewardship policy</p>
+        <h2>Verify, consolidate, budget, separate.</h2>
+        <p class="section-lede">This is the policy the board should adopt before any DNS change or renewal. It is written for the current 1,055-row ledger and should be updated as the inventory is reconciled.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>One registry</h3>
+            <p>Every domain, owner/entity, registrant, expiry, nameservers, DNS target, mail use, and steward. No registrar credentials or transfer codes in the registry or code.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Verify before acting</h3>
+            <p>Confirm ownership and expiry with the registrar or registry data. A receipt is not proof. Mark each domain verified, at-risk, expired, or not-owned.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Canonical rule</h3>
+            <p>Each brand has one primary URL. Other TLDs 301 to it. The board approves the canonical map and any exceptions.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">04</span>
+            <h3>Keep / retire</h3>
+            <p>Keep for mission use, verified traffic, a campaign, or strategic protection. Retire or let lapse after a documented grace period when there is no use case and no approved budget.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">05</span>
+            <h3>Budget</h3>
+            <p>The board approves an annual renewal budget and a cap. No automatic renewal of the full portfolio. Review at 90/60/30 days before expiry.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">06</span>
+            <h3>Separate adult content</h3>
+            <p>Separate environment, age gate, access controls, privacy review, and no public sitemap/analytics. The board approves any public adult activity separately.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">07</span>
+            <h3>Security</h3>
+            <p>Registrar/DNS accounts with MFA, least privilege, and a named owner. Monitor expiry and DNS changes. Test restores.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">08</span>
+            <h3>Annual audit</h3>
+            <p>Review the registry, renewal spend, redirects, and compliance. Report to the board and update the policy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cashflow">
+      <div class="container narrow">
+        <p class="eyebrow">Cash flow</p>
+        <h2>Illustrative scenarios, not a forecast.</h2>
+        <p class="section-lede">The first batch has a hard ceiling: 8 paid seats at $139 = $1,112. Sponsorships and fundraising can add more, but fundraising is uncertain and should not be spent before receipt.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Line</th>
+                <th scope="col">Conservative</th>
+                <th scope="col">Base</th>
+                <th scope="col">Stretch</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Intern calls (8 × $139)</td><td class="num-cell">$1,112</td><td class="num-cell">$1,112</td><td class="num-cell">$1,112</td></tr>
+              <tr><td>Sponsors</td><td class="num-cell">$1,000</td><td class="num-cell">$2,000</td><td class="num-cell">$6,000</td></tr>
+              <tr><td>Fundraising</td><td class="num-cell">$1,500</td><td class="num-cell">$5,000</td><td class="num-cell">$12,000</td></tr>
+              <tr><td><strong>Gross</strong></td><td class="num-cell"><strong>$3,612</strong></td><td class="num-cell"><strong>$8,112</strong></td><td class="num-cell"><strong>$19,112</strong></td></tr>
+              <tr><td>Processing (~3%)</td><td class="num-cell">$108</td><td class="num-cell">$243</td><td class="num-cell">$573</td></tr>
+              <tr><td><strong>Total costs</strong></td><td class="num-cell"><strong>$1,980</strong></td><td class="num-cell"><strong>$2,100</strong></td><td class="num-cell"><strong>$2,880</strong></td></tr>
+              <tr><td><strong>Illustrative net</strong></td><td class="num-cell"><strong>$1,524</strong></td><td class="num-cell"><strong>$5,769</strong></td><td class="num-cell"><strong>$15,659</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="notice">
+          <strong>The domain-renewal trap:</strong> 1,055 domains × $12/year = $12,660/year. A kept set of 40 domains at $12/year = $480/year. The full-portfolio renewal cost exceeds the conservative net. The board should approve a keep/retire list and a renewal budget, not automatic renewal of 1,055 domains.
+        </div>
+
+        <p class="fine">Assumptions: 8 paid calls; 2/4/6 sponsors at $500/$500/$1,000; fundraising $1,500/$5,000/$12,000; ~3% processing; hosting $360/$360/$480; kept domains $480/$480/$720; email/tools $240/$360/$480; compliance/legal/accounting $900/$900/$1,200. See <code>board/CASHFLOW.md</code> and the model script for the full breakdown.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="adopt">
+      <div class="container narrow">
+        <p class="eyebrow">Adoption checklist</p>
+        <h2>What has to happen next.</h2>
+        <ul class="checklist">
+          <li><strong>Choose entity and jurisdiction</strong> with counsel; draft articles/bylaws and a conflict-of-interest policy.</li>
+          <li><strong>Hold the organizational meeting</strong>, elect directors/officers, and adopt the charter.</li>
+          <li><strong>Open/confirm a bank account</strong> in the entity name.</li>
+          <li><strong>Assign domain registry ownership</strong> and update registrar contacts where allowed.</li>
+          <li><strong>Adopt the domain stewardship policy</strong> and the annual renewal budget.</li>
+          <li><strong>Set up records, minutes, and a decision log.</strong></li>
+          <li><strong>File required state/federal notices</strong> and tax registrations.</li>
+        </ul>
+        <p class="fine">This page is a governance template, not legal, tax, or financial advice. Have counsel and a qualified accountant review it before formation or filing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CSORT</strong>
+        <p class="muted">Cyber &amp; Security Operator Resilience Training · Washington, DC</p>
+      </div>
+      <p class="fine">Draft charter · <a href="platform.html">Platform</a> · <a href="index.html">Interns</a></p>
+    </div>
+  </footer>
+</body>
+</html>

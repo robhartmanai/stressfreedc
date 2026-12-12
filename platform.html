@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSORT Platform — one clean hub, autotested pages</title>
+  <meta name="description" content="CSORT's resilient publishing platform: a Ghost hub, a domain gateway, generated landing pages, and an autotest gate. Working prototype and board-ready plan.">
+  <meta name="theme-color" content="#06090c">
+  <meta property="og:title" content="CSORT Platform">
+  <meta property="og:description" content="One clean hub. A deliberate layout for every domain. Autotested before launch.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%2306090c'/%3E%3Cpath d='M20 5 32 10v9c0 8-5.5 14-12 17C13.5 33 8 27 8 19V10L20 5Z' fill='none' stroke='%2355e6b0' stroke-width='2'/%3E%3Cpath d='m20 12 3 6h6l-5 4 2 6-6-4-6 4 2-6-5-4h6l3-6Z' fill='%2355e6b0'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .notice {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 12px;
+      color: #d7e9e1;
+    }
+    .notice.warn {
+      border-left-color: var(--amber);
+      background: var(--amber-soft);
+      color: #ffe4c7;
+    }
+    @media (max-width: 860px) {
+      .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 16px;
+        padding: 12px 0;
+      }
+      .header-inner {
+        flex-wrap: wrap;
+        padding: 12px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="CSORT home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 2.5 34 8v10c0 9-6 15.5-14 19C12 33.5 6 27 6 18V8l14-5.5Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="m20 11 3.2 6.4L29.5 19l-6.3 1.6L20 27l-3.2-6.4L10.5 19l6.3-1.6L20 11Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <strong>CSORT</strong>
+          <small>Cyber &amp; Security Operator Resilience Training</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Interns</a>
+        <a href="platform.html">Platform</a>
+        <a href="board.html">Board</a>
+        <a href="index.html#apply">Apply</a>
+      </nav>
+
+      <a class="btn btn-small" href="index.html#apply">Apply</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Platform · resilience by design</p>
+          <h1>One clean hub. A deliberate layout for every domain.</h1>
+          <p class="lede">CSORT is moving to a Ghost-powered publishing hub with a shared layout, generated landing pages, and an autotest gate. The domain work starts with a ledger that separates what is real from what is merely a receipt.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#architecture">See the architecture</a>
+            <a class="btn btn-ghost" href="board.html">Read the board draft</a>
+          </div>
+
+          <p class="hero-meta">Ghost + PostgreSQL · multi-domain gateway · generated pages · CI autotests</p>
+        </div>
+
+        <aside class="seat-card" aria-label="Platform status">
+          <div class="seat-top">
+            <span class="tag">Status</span>
+            <span class="seat-status">Prototype</span>
+          </div>
+          <div class="seat-big" aria-hidden="true">1,055</div>
+          <p class="seat-label">ledger rows</p>
+          <ul class="seat-list">
+            <li><span>Receipt domains</span><strong>1,054</strong></li>
+            <li><span>Live hub seeded</span><strong>1</strong></li>
+            <li><span>Unverified</span><strong>100%</strong></li>
+            <li><span>Browser checks</span><strong>8/8</strong></li>
+          </ul>
+          <div class="seat-foot">Private/working repo · not public domain lists</div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="What CSORT does">
+      <div class="container">
+        <p>Free community courses in DC <span>·</span> Operator resilience <span>·</span> Interns and volunteers <span>·</span> Domain stewardship</p>
+      </div>
+    </div>
+
+    <section class="section" id="architecture">
+      <div class="container">
+        <p class="eyebrow">The architecture</p>
+        <h2>One hub. A gateway. A clean layout.</h2>
+        <p class="section-lede">Ghost runs the mission content. A domain gateway serves generated pages and redirects. A shared template keeps the layout consistent. Autotests run before anything is published.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Ghost hub</h3>
+            <p>One publication for courses, internships, events, board news, and staff workflows. PostgreSQL for durable data; automated backups; a staging/production path.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>Domain gateway</h3>
+            <p>Generated landing pages for primary domains, 301 redirects for TLD variants, no-index holds, and a separate adult environment. The gateway is designed for a multi-domain edge/CDN, not one server pretending to be 1,054 servers.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>Autotest gate</h3>
+            <p>Every build checks status, title, one H1, canonical, robots rules, assets, redirect targets, manifest counts, mobile layout, and console errors. No page goes live untested.</p>
+          </article>
+        </div>
+
+        <div class="notice warn">
+          <strong>The hard part is not the CMS.</strong> It is 1,054 receipt domains that may not be owned or renewed, plus TLS for unrelated domains. Verify ownership first, consolidate each brand to one primary, and let the board approve a keep/retire list and renewal budget. Do not run 1,054 Ghost blogs.
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ledger">
+      <div class="container">
+        <p class="eyebrow">The domain ledger</p>
+        <h2>1,055 rows. 471 brand names. A portfolio, not a pile.</h2>
+        <p class="section-lede">The ledger starts from 1,054 Spaceship receipt-catalog domains plus the live <code>stressfreedc.org</code> hub. A receipt is not proof of ownership, renewal, DNS, or current use. Every row is marked unverified.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">471</span>
+            <h3>Unique base names</h3>
+            <p>284 names carry more than one TLD, covering 867 domains. Most of the portfolio is variant registrations, not 1,054 independent businesses.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">549</span>
+            <h3>Proposed redirects</h3>
+            <p>TLD variants that should 301 to a selected primary, subject to ownership and board approval.</p>
+          </article>
+          <article class="card">
+            <span class="card-num">401</span>
+            <h3>Proposed landing pages</h3>
+            <p>Primary URLs for a clean generated page. The ledger also has 32 core, 25 hold-review, 47 adult-separate, and 1 canonical-live rows.</p>
+          </article>
+        </div>
+
+        <div class="grid-3" style="margin-top: 18px;">
+          <article class="card">
+            <h3>Adult / restricted</h3>
+            <p>47 domains are kept out of public listings and handled in a separate, age-gated, access-controlled environment. They are not listed here.</p>
+          </article>
+          <article class="card">
+            <h3>Hold review</h3>
+            <p>25 unassigned one-offs stay no-index until a steward and a use case are approved.</p>
+          </article>
+          <article class="card">
+            <h3>Live hub</h3>
+            <p><code>stressfreedc.org</code> is seeded as the canonical public hub. Custom-domain DNS, hosting, and the Ghost deployment still need configuration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testing">
+      <div class="container">
+        <p class="eyebrow">Autotesting</p>
+        <h2>No page goes live untested.</h2>
+        <p class="section-lede">The suite checks every generated page and redirect. Browser checks run on a sample with a real Chromium engine at mobile width.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Static / HTTP</h3>
+            <p>Status, title, one H1, canonical, meta description, robots, local assets, redirect targets, and manifest counts.</p>
+          </article>
+          <article class="card">
+            <h3>Browser</h3>
+            <p>Chromium at 390×844: visible CTA, no horizontal overflow, no console errors, correct redirects, hidden adult domains.</p>
+          </article>
+          <article class="card">
+            <h3>CI gate</h3>
+            <p>Regenerate the ledger and pages, fail on drift, run the full live suite, then run browser checks before publish.</p>
+          </article>
+        </div>
+
+        <div class="notice">
+          Current verified result: 506 pages and 549 redirects checked; 1,055 ledger rows; 8/8 browser checks passed. This is a prototype gate, not a substitute for a full production audit.
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="people">
+      <div class="container">
+        <p class="eyebrow">People</p>
+        <h2>Interns and volunteers, with clear work.</h2>
+        <p class="section-lede">Interns join a small batch with a founder call, a personal plan, and a fundraising link. Volunteers help with courses, events, outreach, content, and operations.</p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">Interns</span>
+            <h3>Founding batch</h3>
+            <p>8 seats, a $139 founding member call, real project ownership, mentorship, and the Founder's Cup.</p>
+            <p><a href="index.html#apply">Apply for interns →</a></p>
+          </article>
+          <article class="card">
+            <span class="card-num">Volunteers</span>
+            <h3>Give a few hours</h3>
+            <p>Workshop support, outreach, content, design, video/Loom answers, and event logistics. No fee; coordinate with the team.</p>
+            <p><a href="mailto:hello@stressfreedc.org?subject=CSORT%20volunteer">Offer to volunteer →</a></p>
+          </article>
+          <article class="card">
+            <span class="card-num">Partners</span>
+            <h3>Fund the work</h3>
+            <p>Sponsor a seat, donate a prize, or fund a free course. Suggested tiers: $250 / $500 / $1,000 / $2,500.</p>
+            <p><a href="mailto:hello@stressfreedc.org?subject=CSORT%20partnership">Talk partnership →</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="status">
+      <div class="container narrow">
+        <p class="eyebrow">Status and next steps</p>
+        <h2>What is live, what is next.</h2>
+        <ul class="checklist">
+          <li><strong>Live:</strong> the founding-intern page on GitHub Pages.</li>
+          <li><strong>Built and verified locally:</strong> the 1,055-row ledger, generated pages, gateway, static/HTTP checks, and browser checks.</li>
+          <li><strong>Needs a host:</strong> Ghost + PostgreSQL production deployment, backups, monitoring, and custom-domain DNS.</li>
+          <li><strong>Needs access:</strong> registrar/Spaceship reconciliation, a Stripe/PayPal payment link, and the entity/board decision.</li>
+          <li><strong>Then:</strong> run the full matrix, publish only green, and open the intern/volunteer workflows.</li>
+        </ul>
+        <p class="fine">This page describes a prototype and a plan. It is not a claim that every domain is owned, that the Ghost hub is live, or that payments are connected.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CSORT</strong>
+        <p class="muted">Cyber &amp; Security Operator Resilience Training · Washington, DC</p>
+      </div>
+      <p class="fine">Platform prototype · <a href="index.html">Interns</a> · <a href="board.html">Board</a></p>
+    </div>
+  </footer>
+</body>
+</html>
