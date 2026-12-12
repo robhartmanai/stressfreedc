@@ -4,8 +4,13 @@
   // -------------------------------------------------------------------------
   // CSORT Batch 01 — configuration
   // -------------------------------------------------------------------------
-  // Where intern applications are delivered (FormSubmit forwards them by email).
-  const FORM_ENDPOINT = "https://formsubmit.co/ajax/robhartmanai@pm.me";
+  // OpenApps form endpoint. Submissions are stored on the form and readable
+  // with the private owner key; no third-party inbox is involved.
+  const FORM_ENDPOINT =
+    "https://functions.openapps.xyz/apps/cf614aedcf4cdabfa9c45095/api/forms/Asss99Uyvrq8FzumaVqY/responses";
+
+  // Standalone version of the same application, used as a no-JS fallback.
+  const FORM_FALLBACK = "https://forms-free.openapps.xyz/f/Asss99Uyvrq8FzumaVqY";
 
   // Paste your Stripe / PayPal payment link here. Leave empty to use the
   // "request your payment link" email fallback while the checkout is connected.
@@ -17,6 +22,18 @@
 
   // Increment after each completed $139 payment. At 8 the form closes.
   const SEATS_TAKEN = 0;
+
+  // OpenApps question IDs for the Batch 01 application.
+  const Q = {
+    name: "PDbm7iSy",
+    email: "RR56s8Fr",
+    school: "xkdfvLWy",
+    level: "z4afsae6",
+    phone: "hHfNQaaX",
+    message: "6LYP5jtk",
+    role: "cCKuxAj2",
+    agreement: "cBCssgj8"
+  };
 
   // -------------------------------------------------------------------------
 
@@ -102,8 +119,21 @@
     }
 
     const data = new FormData(form);
-    const name = firstName(data.get("name"));
-    const email = String(data.get("email") || "").trim();
+    const name = firstName(data.get(Q.name));
+    const email = String(data.get(Q.email) || "").trim();
+
+    const answers = {
+      [Q.name]: String(data.get(Q.name) || "").trim(),
+      [Q.email]: email,
+      [Q.school]: String(data.get(Q.school) || "").trim(),
+      [Q.level]: String(data.get(Q.level) || "").trim(),
+      [Q.message]: String(data.get(Q.message) || "").trim(),
+      [Q.role]: String(data.get(Q.role) || "Student").trim(),
+      [Q.agreement]: "yes"
+    };
+
+    const phone = String(data.get(Q.phone) || "").trim();
+    if (phone) answers[Q.phone] = phone;
 
     submitBtn.disabled = true;
     const originalLabel = submitBtn.textContent;
@@ -112,19 +142,22 @@
     try {
       const response = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        body: data,
-        headers: { Accept: "application/json" }
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify({ answers })
       });
 
       const payload = await response.json().catch(() => ({}));
-      const ok = payload && (payload.success === true || payload.success === "true");
+      const ok = response.ok && payload && payload.ok === true;
 
       if (!ok) {
-        const message = String(payload.message || "");
-        if (/activation/i.test(message)) {
-          throw new Error("Our form inbox is being activated. Please email hello@stressfreedc.org and we'll add you manually.");
-        }
-        throw new Error(message || "Submission failed. Please try again or email hello@stressfreedc.org.");
+        const message = String(payload.message || payload.error || "");
+        throw new Error(
+          message ||
+          `Submission failed (${response.status}). Please try again, open the standalone application, or email hello@stressfreedc.org.`
+        );
       }
 
       form.hidden = true;

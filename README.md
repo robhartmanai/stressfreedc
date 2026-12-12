@@ -21,9 +21,9 @@ the Founder's Cup as the founding member who raises the most money for CSORT.
 
 Open `app.js` and check the four values at the top:
 
-1. **`FORM_ENDPOINT`** — where applications are delivered. Currently
-   `https://formsubmit.co/ajax/robhartmanai@pm.me`. Change this if you want
-   student applications to go to a different inbox.
+1. **`FORM_ENDPOINT`** — the OpenApps form endpoint. Applications are stored
+   on the form and can be read with a private owner key. The standalone form
+   is `https://forms-free.openapps.xyz/f/Asss99Uyvrq8FzumaVqY`.
 2. **`PAYMENT_LINK`** — paste your Stripe or PayPal payment link for the $139
    Founding Member Call. While empty, the success screen offers
    "Request your payment link" (a mailto to `ORG_EMAIL`).
@@ -33,11 +33,21 @@ Open `app.js` and check the four values at the top:
    form switches to a "batch full" state. This is currently manual; it is not
    tied to the payment processor yet.
 
-### Form inbox activation
+### Viewing responses
 
-The first submission to a new FormSubmit address sends a confirmation email
-with an **Activate Form** link. Click that link once, then submit a test
-application. After activation, real applications are delivered to the inbox.
+The application is stored by OpenApps, not emailed automatically. The form
+creation response included a private owner key and a results URL with that key
+in the fragment. Keep both private; they are the only way to read or change the
+responses.
+
+I'm holding the private owner key for this deployment. Ask me to pull new
+applications and I'll return them as a list or CSV. The public form link is
+fine to share with students; it does not expose the owner key.
+
+### Standalone form
+
+If JavaScript is unavailable, the page links to the same application as a
+standalone form: `https://forms-free.openapps.xyz/f/Asss99Uyvrq8FzumaVqY`.
 
 ### $139 payment link (Stripe example)
 
